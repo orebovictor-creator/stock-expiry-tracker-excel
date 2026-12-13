@@ -1,0 +1,53 @@
+SKU,Product,Category,UnitCost,Price,ShelfLifeDays,LeadTimeDays
+P001,Fresh milk 500ml,Dairy and eggs,42,55,7,2
+P002,Fresh milk 1L,Dairy and eggs,80,105,7,2
+P003,Yoghurt 250ml,Dairy and eggs,35,50,21,3
+P004,Yoghurt 500ml,Dairy and eggs,62,85,21,3
+P005,Eggs tray of 30,Dairy and eggs,400,480,25,3
+P006,Butter 250g,Dairy and eggs,210,260,90,5
+P007,Cheese slices 200g,Dairy and eggs,190,245,120,5
+P008,Bread white 400g,Bakery,50,65,4,1
+P009,Bread brown 400g,Bakery,55,70,4,1
+P010,Buns pack of 6,Bakery,60,80,4,1
+P011,Cake slices pack,Bakery,45,65,6,2
+P012,Mandazi pack,Bakery,30,45,3,1
+P013,Bottled water 500ml,Beverages,14,25,365,3
+P014,Bottled water 1.5L,Beverages,35,55,365,3
+P015,Soda 500ml,Beverages,38,55,180,4
+P016,Soda 2L,Beverages,90,125,180,4
+P017,Juice 1L,Beverages,110,150,120,5
+P018,Energy drink 300ml,Beverages,60,90,240,5
+P019,Tea bags 100s,Beverages,180,235,540,7
+P020,Coffee sachets pack,Beverages,120,165,365,7
+P021,Crisps 50g,Snacks,25,40,150,5
+P022,Biscuits 100g,Snacks,30,45,240,5
+P023,Chocolate bar,Snacks,45,70,300,7
+P024,Peanuts 100g,Snacks,30,45,240,5
+P025,Chewing gum,Snacks,10,20,540,7
+P026,Sweets bag,Snacks,35,55,360,7
+P027,Cereal bar,Snacks,40,60,180,7
+P028,Maize flour 2kg,Cooking and staples,150,185,180,4
+P029,Wheat flour 2kg,Cooking and staples,160,195,180,4
+P030,Rice 1kg,Cooking and staples,140,175,540,5
+P031,Sugar 1kg,Cooking and staples,150,185,540,4
+P032,Cooking oil 1L,Cooking and staples,260,320,360,5
+P033,Cooking oil 3L,Cooking and staples,720,850,360,5
+P034,Salt 500g,Cooking and staples,25,40,720,5
+P035,Tomato paste 70g,Cooking and staples,25,35,540,7
+P036,Laundry soap bar,Household,60,85,720,7
+P037,Washing powder 1kg,Household,230,295,720,7
+P038,Dish soap 500ml,Household,110,150,720,7
+P039,Toilet paper 4 rolls,Household,130,175,1000,7
+P040,Bleach 750ml,Household,90,125,720,7
+P041,Matches,Household,10,15,1000,7
+P042,Batteries AA 4 pack,Household,80,130,720,10
+P043,Light bulb,Household,150,220,1000,10
+P044,Bath soap,Personal care,45,65,720,7
+P045,Toothpaste 100ml,Personal care,95,135,720,7
+P046,Toothbrush,Personal care,40,65,1000,7
+P047,Shampoo 200ml,Personal care,160,220,720,7
+P048,Body lotion 250ml,Personal care,180,250,720,7
+P049,Sanitary pads 10s,Personal care,90,130,720,7
+P050,Deodorant spray,Personal care,190,270,720,10
+P051,Razor blades 5 pack,Personal care,60,95,1000,10
+P052,Nappies 20s,Personal care,550,720,1000,10
